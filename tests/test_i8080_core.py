@@ -202,7 +202,7 @@ def test_in_out_ports():
 def test_halt():
     c, _ = cpu([0x76])
     c.step()
-    assert c.halted and c.ien == 0
+    assert c.halted          # HLT halts; it does NOT clear ien
 
 
 def test_rotates():
@@ -219,7 +219,7 @@ def test_rotates():
 
 
 @pytest.mark.parametrize("op", [0x08, 0x10, 0x18, 0x20, 0x28, 0x30, 0x38,
-                                0xD9, 0xDD, 0xED, 0xFD])
+                                0xCB, 0xD9, 0xDD, 0xED, 0xFD])
 def test_undefined_opcodes_fault_and_nop(op):
     c, _ = cpu([op])
     cycles = c.step()

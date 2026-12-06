@@ -252,7 +252,11 @@ class Emu8080:
                 dst = (op >> 3) & 7
                 regs = [b, c, d, e, h, l, 0, a]
                 value = self._read((h << 8) | l) if dst == 6 else regs[dst]
-                value = (value + (1 if op < 0x08 or (op & 0x08) == 0 else -1)) & 0xFF
+                # INR encodings have bit0..2 == 4, DCR == 5
+                value = (value + (1 if (op & 7) == 4 else -1)) & 0xFF
+                s = (value >> 7) & 1          # INR/DCR set Z/S/P, never CY
+                z = int(value == 0)
+                p = int(bin(value).count("1") % 2 == 0)
                 if dst == 6:
                     self._write((h << 8) | l, value)
                 else:
@@ -261,7 +265,8 @@ class Emu8080:
                 continue
             if op in (0x03, 0x13, 0x23, 0x33, 0x0B, 0x1B, 0x2B, 0x3B):
                 rp = (op >> 4) & 3
-                delta = 1 if op < 0x10 else -1
+                # INX encodings are 03/13/23/33 (bit3 clear); DCX 0B/1B/2B/3B
+                delta = 1 if (op & 0x08) == 0 else -1
                 if rp == 0:
                     v = ((b << 8) | c) + delta; b, c = (v & 0xFFFF) >> 8, v & 0xFF
                 elif rp == 1:
