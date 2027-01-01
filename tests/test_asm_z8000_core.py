@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Z8000 coverage added from the Commodore_900/MAME-derived core."""
 
 from cpu_cabinet.asm import assemble, disassemble, run

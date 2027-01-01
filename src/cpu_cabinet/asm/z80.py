@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """z80 backend for the SOPHIE inline assembler."""
 from __future__ import annotations
 

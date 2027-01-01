@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Zilog Z8000 assembler and Z8002-mode emulator driver.
 
 The emulator delegates to the full MAME-derived Z8001/Z8002 core in

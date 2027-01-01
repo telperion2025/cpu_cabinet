@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """SuperH SH-2 assembler and emulator subset."""
 from __future__ import annotations
 

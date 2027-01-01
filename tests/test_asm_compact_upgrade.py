@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Coverage added while raising AVR, MIPS, PowerPC and SH-2 to moderate."""
 
 from cpu_cabinet.asm import assemble, disassemble, run

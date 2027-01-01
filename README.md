@@ -27,3 +27,7 @@ cycles = cpu.run(100_000)
 
 Undefined 8080 opcodes (08/10/18/20/28/30/38/D9/DD/ED/FD) execute as NOP
 but increment `cpu.fault_count`, so stray execution stays observable.
+
+## Licence
+
+Copyright (c) 2026 Andrew Christison, under the MIT licence: see [LICENSE](LICENSE). Other people's work in this repository keeps its own terms: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

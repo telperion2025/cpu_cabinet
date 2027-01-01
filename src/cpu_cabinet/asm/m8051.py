@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Intel 8051 assembler and emulator.
 
 The core models the 8051 register banks, the PSW flags (CY, AC, F0,

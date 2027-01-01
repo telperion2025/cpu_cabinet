@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Small disassemblers and the public ``disassemble`` entry point.
 
 The coverage is intentionally practical rather than exhaustive: the

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Standalone software CPU cores (bus-based, cycle-counted).
 
 Unlike the per-CPU emulator subsets in :mod:`cpu_cabinet.asm`, the cores

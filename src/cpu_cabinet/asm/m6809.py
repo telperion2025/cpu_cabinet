@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """m6809 backend for the SOPHIE inline assembler.
 
 The MC6809 instruction set is modelled: byte and word loads/stores,

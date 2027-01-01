@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """PDP-11 base/EIS conformance tests.
 
 The emulator is informed by the user's eleven13 PDP-11 reference core.

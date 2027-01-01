@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """8051 SFR, flag, timer, interrupt and full-form coverage."""
 
 from cpu_cabinet.asm import assemble, disassemble, run

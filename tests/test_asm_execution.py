@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Execution conformance and emulator edge-case tests.
 
 These run small programs and check observable results: registers returned

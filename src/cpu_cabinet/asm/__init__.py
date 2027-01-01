@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Inline assembler and emulator backends for SOPHIE BASIC.
 
 Each backend is a deliberately compact instruction subset, not a full ISA

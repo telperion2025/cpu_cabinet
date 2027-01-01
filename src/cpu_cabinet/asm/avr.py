@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """AVR8 assembler and emulator subset."""
 from __future__ import annotations
 

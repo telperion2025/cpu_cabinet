@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """65C02 additions on top of the 6502 backend."""
 from __future__ import annotations
 

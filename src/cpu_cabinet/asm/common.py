@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Shared helpers and the two-pass assembler driver.
 
 Backend modules provide ``_size`` and ``_encode`` hooks; this module owns
