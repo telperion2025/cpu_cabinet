@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Intel 8080 assembler and emulator subset."""
 from __future__ import annotations
 

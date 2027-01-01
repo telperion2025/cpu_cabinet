@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """m88k backend for the SOPHIE inline assembler.
 
 The MC88100 integer core and its single/double-precision floating-point

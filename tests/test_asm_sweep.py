@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Broad execution sweeps for the compact backend subsets."""
 from cpu_cabinet.asm import assemble, run
 

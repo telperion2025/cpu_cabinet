@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Opcode and execution tests for the shortlist CPU families."""
 import pytest
 

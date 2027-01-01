@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """i8080 — from-scratch Intel 8080 core.
 
 Origin: CPM_Workstation (telperion2025/cpm_workstation), where it runs the

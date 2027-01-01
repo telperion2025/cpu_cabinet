@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Broader assembler/emulator instruction coverage."""
 
 from cpu_cabinet.asm import assemble, run

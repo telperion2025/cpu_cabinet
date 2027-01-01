@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """16-bit x86 (8086/8088) assembler and emulator.
 
 The emulator is the full base 8086/8088 core, adapted from the user's

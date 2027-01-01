@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Broader instruction coverage for the extended assembler backends."""
 
 from cpu_cabinet.asm import AsmError, assemble, run

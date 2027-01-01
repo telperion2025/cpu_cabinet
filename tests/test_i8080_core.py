@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Conformance tests for cpu_cabinet.cores.i8080 (the CPM_Workstation core).
 
 The core runs real DRI CP/M 2.2 in CPM_Workstation; these tests pin the

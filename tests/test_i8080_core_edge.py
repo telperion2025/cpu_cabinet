@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Edge and conformance tests for cpu_cabinet.cores.i8080 (round-driven).
 
 Each round of review added pinning tests for real-8080 semantics the core

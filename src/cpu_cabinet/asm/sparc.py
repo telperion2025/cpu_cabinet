@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """SPARC V8 assembler and emulator subset."""
 from __future__ import annotations
 

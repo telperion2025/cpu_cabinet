@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Byte-level opcode conformance tests for every assembler family.
 
 Expected bytes are the documented encodings for the architecture (not

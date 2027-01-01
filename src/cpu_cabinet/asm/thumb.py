@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """ARM Thumb-1 assembler and emulator."""
 from __future__ import annotations
 

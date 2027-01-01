@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """RISC-V RV32I assembler and emulator subset."""
 from __future__ import annotations
 

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Zilog Z8001/Z8002 execution core.
 
 Vendored and adapted from the Commodore_900 project's

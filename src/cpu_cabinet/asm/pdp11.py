@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """PDP-11 assembler and emulator.
 
 The emulator covers the base PDP-11/20 instruction set plus the EIS

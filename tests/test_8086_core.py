@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """MC8086/8088 core conformance tests.
 
 The core is adapted from the user's Olivetti M19 8088 implementation.

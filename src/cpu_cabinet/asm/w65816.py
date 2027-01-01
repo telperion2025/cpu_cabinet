@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """w65816 backend for the SOPHIE inline assembler.
 
 The emulator models the 64 KB bank-0 view used by the rest of the
